@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Cliente - ConsultaFácil</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>ConsultaFácil</h1>
+            </div>
+            <nav class="nav">
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="agendamento.html">Agendamento</a></li>
+                    <li><a href="clientes.html" class="active">Área do Cliente</a></li>
+                    <li><a href="relatorios.html">Relatórios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Área do Cliente</h2>
+                <p>Consulte seus agendamentos e acompanhe suas consultorias</p>
+            </div>
+        </section>
+
+        <section class="client-dashboard">
+            <div class="container">
+                <div class="dashboard-grid">
+                    <aside class="sidebar">
+                        <div class="user-profile">
+                            <div class="user-avatar"></div>
+                            <div class="user-info">
+                                <h3>Olá, João Silva</h3>
+                                <p>Último acesso: 28/05/2025</p>
+                            </div>
+                        </div>
+                        <nav class="sidebar-nav">
+                            <ul>
+                                <li class="active"><a href="#" data-tab="upcoming">Próximos Agendamentos</a></li>
+                                <li><a href="#" data-tab="history">Histórico de Consultorias</a></li>
+                                <li><a href="#" data-tab="documents">Documentos</a></li>
+                                <li><a href="#" data-tab="profile">Meu Perfil</a></li>
+                            </ul>
+                        </nav>
+                    </aside>
+
+                    <div class="dashboard-content">
+                        <div class="dashboard-tab active" id="upcoming">
+                            <h3>Próximos Agendamentos</h3>
+                            <div class="appointments-list">
+                                <div class="appointment-card">
+                                    <div class="appointment-date">
+                                        <span class="day">12</span>
+                                        <span class="month">JUN</span>
+                                    </div>
+                                    <div class="appointment-details">
+                                        <h4>Consultoria Financeira</h4>
+                                        <p>Horário: 10:30 - 12:00</p>
+                                        <p>Consultor: Dr. Ricardo Mendes</p>
+                                    </div>
+                                    <div class="appointment-actions">
+                                        <button class="btn btn-sm btn-outline">Reagendar</button>
+                                        <button class="btn btn-sm btn-error">Cancelar</button>
+                                    </div>
+                                </div>
+                                <div class="appointment-card">
+                                    <div class="appointment-date">
+                                        <span class="day">28</span>
+                                        <span class="month">JUN</span>
+                                    </div>
+                                    <div class="appointment-details">
+                                        <h4>Gestão de Projetos</h4>
+                                        <p>Horário: 14:00 - 15:30</p>
+                                        <p>Consultor: Dra. Amanda Souza</p>
+                                    </div>
+                                    <div class="appointment-actions">
+                                        <button class="btn btn-sm btn-outline">Reagendar</button>
+                                        <button class="btn btn-sm btn-error">Cancelar</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dashboard-actions">
+                                <a href="agendamento.html" class="btn btn-primary">Novo Agendamento</a>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-tab" id="history">
+                            <h3>Histórico de Consultorias</h3>
+                            <div class="history-list">
+                                <div class="history-card completed">
+                                    <div class="history-icon"></div>
+                                    <div class="history-details">
+                                        <h4>Consultoria Financeira</h4>
+                                        <p>Data: 15/04/2025 | Horário: 10:30 - 12:00</p>
+                                        <p>Consultor: Dr. Ricardo Mendes</p>
+                                        <div class="status-badge completed">Concluída</div>
+                                    </div>
+                                    <div class="history-actions">
+                                        <button class="btn btn-sm btn-outline">Ver Relatório</button>
+                                    </div>
+                                </div>
+                                <div class="history-card completed">
+                                    <div class="history-icon"></div>
+                                    <div class="history-details">
+                                        <h4>Marketing Estratégico</h4>
+                                        <p>Data: 28/03/2025 | Horário: 14:00 - 15:30</p>
+                                        <p>Consultor: Dra. Patrícia Lima</p>
+                                        <div class="status-badge completed">Concluída</div>
+                                    </div>
+                                    <div class="history-actions">
+                                        <button class="btn btn-sm btn-outline">Ver Relatório</button>
+                                    </div>
+                                </div>
+                                <div class="history-card cancelled">
+                                    <div class="history-icon"></div>
+                                    <div class="history-details">
+                                        <h4>Inovação Empresarial</h4>
+                                        <p>Data: 10/03/2025 | Horário: 09:00 - 10:30</p>
+                                        <p>Consultor: Dr. Fernando Costa</p>
+                                        <div class="status-badge cancelled">Cancelada</div>
+                                    </div>
+                                    <div class="history-actions">
+                                        <button class="btn btn-sm btn-outline">Reagendar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-tab" id="documents">
+                            <h3>Documentos e Relatórios</h3>
+                            <div class="documents-list">
+                                <div class="document-card">
+                                    <div class="document-icon pdf"></div>
+                                    <div class="document-info">
+                                        <h4>Relatório Financeiro - Abril/2025</h4>
+                                        <p>Enviado em: 16/04/2025</p>
+                                    </div>
+                                    <div class="document-actions">
+                                        <button class="btn btn-sm btn-outline">Visualizar</button>
+                                        <button class="btn btn-sm btn-primary">Download</button>
+                                    </div>
+                                </div>
+                                <div class="document-card">
+                                    <div class="document-icon doc"></div>
+                                    <div class="document-info">
+                                        <h4>Plano de Ação - Marketing</h4>
+                                        <p>Enviado em: 29/03/2025</p>
+                                    </div>
+                                    <div class="document-actions">
+                                        <button class="btn btn-sm btn-outline">Visualizar</button>
+                                        <button class="btn btn-sm btn-primary">Download</button>
+                                    </div>
+                                </div>
+                                <div class="document-card">
+                                    <div class="document-icon xls"></div>
+                                    <div class="document-info">
+                                        <h4>Análise de Indicadores - Q1/2025</h4>
+                                        <p>Enviado em: 05/04/2025</p>
+                                    </div>
+                                    <div class="document-actions">
+                                        <button class="btn btn-sm btn-outline">Visualizar</button>
+                                        <button class="btn btn-sm btn-primary">Download</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-tab" id="profile">
+                            <h3>Meu Perfil</h3>
+                            <form class="profile-form">
+                                <div class="form-group">
+                                    <label for="profile-name">Nome Completo</label>
+                                    <input type="text" id="profile-name" value="João Silva" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-email">E-mail</label>
+                                    <input type="email" id="profile-email" value="joao.silva@empresa.com.br" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-phone">Telefone</label>
+                                    <input type="tel" id="profile-phone" value="(11) 98765-4321" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-company">Empresa</label>
+                                    <input type="text" id="profile-company" value="Silva & Associados Ltda." readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-position">Cargo</label>
+                                    <input type="text" id="profile-position" value="Diretor Financeiro" readonly>
+                                </div>
+                                <div class="profile-actions">
+                                    <button type="button" class="btn btn-outline">Solicitar Alteração</button>
+                                    <button type="button" class="btn btn-primary">Alterar Senha</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="clients-section">
+            <div class="container">
+                <h3 class="section-title">Clientes Cadastrados</h3>
+                <div class="clients-grid">
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Ana Oliveira</h4>
+                            <p class="client-company">Tech Solutions</p>
+                            <p class="client-position">CEO</p>
+                            <p class="client-email">ana.oliveira@techsolutions.com</p>
+                            <div class="client-tags">
+                                <span class="tag financial">Financeiro</span>
+                                <span class="tag innovation">Inovação</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Carlos Mendes</h4>
+                            <p class="client-company">Rede Varejo Brasil</p>
+                            <p class="client-position">Diretor Comercial</p>
+                            <p class="client-email">carlos.mendes@redevarejo.com.br</p>
+                            <div class="client-tags">
+                                <span class="tag marketing">Marketing</span>
+                                <span class="tag projects">Projetos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Mariana Costa</h4>
+                            <p class="client-company">Construções Integradas</p>
+                            <p class="client-position">CFO</p>
+                            <p class="client-email">mariana.costa@construcoes.com</p>
+                            <div class="client-tags">
+                                <span class="tag financial">Financeiro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Roberto Almeida</h4>
+                            <p class="client-company">Alimentos Naturais S.A.</p>
+                            <p class="client-position">Gerente de Marketing</p>
+                            <p class="client-email">roberto.almeida@alimentosnat.com.br</p>
+                            <div class="client-tags">
+                                <span class="tag marketing">Marketing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Fernanda Lima</h4>
+                            <p class="client-company">Consultoria Jurídica</p>
+                            <p class="client-position">Sócia-Diretora</p>
+                            <p class="client-email">fernanda.lima@jurídica.adv.br</p>
+                            <div class="client-tags">
+                                <span class="tag innovation">Inovação</span>
+                                <span class="tag projects">Projetos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-avatar"></div>
+                        <div class="client-info">
+                            <h4>Lucas Santos</h4>
+                            <p class="client-company">Tecnologia Digital</p>
+                            <p class="client-position">CTO</p>
+                            <p class="client-email">lucas.santos@tecdigital.com</p>
+                            <div class="client-tags">
+                                <span class="tag innovation">Inovação</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>ConsultaFácil</h2>
+                    <p>Consultoria empresarial de excelência</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Links Rápidos</h3>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="agendamento.html">Agendamento</a></li>
+                            <li><a href="clientes.html">Área do Cliente</a></li>
+                            <li><a href="relatorios.html">Relatórios</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Serviços</h3>
+                        <ul>
+                            <li><a href="#">Consultoria Financeira</a></li>
+                            <li><a href="#">Gestão de Projetos</a></li>
+                            <li><a href="#">Marketing Estratégico</a></li>
+                            <li><a href="#">Inovação Empresarial</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contato</h3>
+                        <ul>
+                            <li>contato@consultafacil.com.br</li>
+                            <li>(11) 3456-7890</li>
+                            <li>Av. Paulista, 1000 - São Paulo/SP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ConsultaFácil. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

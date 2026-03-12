@@ -1,0 +1,244 @@
+/* Booking Section */
+.booking-section {
+  padding: var(--spacing-12) 0;
+}
+
+.booking-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-8);
+  background-color: white;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.booking-info {
+  flex: 1;
+  min-width: 300px;
+  padding: var(--spacing-8);
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-info::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  z-index: 1;
+}
+
+.booking-info h3 {
+  color: white;
+  margin-bottom: var(--spacing-6);
+  position: relative;
+  z-index: 2;
+}
+
+.benefits-list {
+  list-style: none;
+  margin-bottom: var(--spacing-8);
+  position: relative;
+  z-index: 2;
+}
+
+.benefits-list li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.benefits-list li::before {
+  content: '';
+  position: absolute;
+  top: 0.25rem;
+  left: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-6);
+  backdrop-filter: blur(5px);
+  position: relative;
+  z-index: 2;
+}
+
+.info-card h4 {
+  color: white;
+  margin-bottom: var(--spacing-2);
+}
+
+.info-card p {
+  margin-bottom: 0;
+}
+
+.booking-form-container {
+  flex: 2;
+  min-width: 350px;
+  padding: var(--spacing-8);
+}
+
+.booking-form h3 {
+  margin-bottom: var(--spacing-8);
+  color: var(--gray-800);
+}
+
+.booking-form .form-group {
+  margin-bottom: var(--spacing-6);
+}
+
+.booking-form label {
+  font-weight: 500;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  border: 1px solid var(--gray-300);
+  transition: all 0.3s ease;
+}
+
+.booking-form input:hover,
+.booking-form select:hover,
+.booking-form textarea:hover {
+  border-color: var(--primary-color);
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.1);
+}
+
+.booking-form .form-actions {
+  margin-top: var(--spacing-8);
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.booking-form .btn {
+  padding: var(--spacing-4) var(--spacing-6);
+}
+
+/* Confirmation Section */
+.confirmation-section {
+  display: none;
+  padding: var(--spacing-12) 0;
+}
+
+.confirmation-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-8);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.confirmation-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-6);
+  background-color: rgba(14, 159, 110, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='%230e9f6e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 1 1-5.93-9.14'%3E%3C/path%3E%3Cpolyline points='22 4 12 14.01 9 11.01'%3E%3C/polyline%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.confirmation-card h2 {
+  color: var(--success-color);
+  margin-bottom: var(--spacing-4);
+}
+
+.confirmation-details {
+  background-color: var(--gray-100);
+  padding: var(--spacing-6);
+  border-radius: var(--border-radius-md);
+  margin: var(--spacing-6) 0;
+  text-align: left;
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: var(--spacing-4);
+  margin-top: var(--spacing-8);
+  justify-content: center;
+}
+
+.confirmation-actions .btn {
+  min-width: 160px;
+}
+
+/* Special CSS for form validation feedback */
+.booking-form input:valid,
+.booking-form select:valid {
+  border-color: var(--success-color);
+}
+
+.booking-form input:focus:valid,
+.booking-form select:focus:valid {
+  box-shadow: 0 0 0 3px rgba(14, 159, 110, 0.1);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .booking-wrapper {
+    flex-direction: column;
+  }
+  
+  .booking-info,
+  .booking-form-container {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .confirmation-actions {
+    flex-direction: column;
+  }
+  
+  .confirmation-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .booking-form .form-actions {
+    flex-direction: column;
+  }
+  
+  .booking-form .btn {
+    width: 100%;
+  }
+}
